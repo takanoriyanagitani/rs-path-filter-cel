@@ -3,6 +3,18 @@ name = "rs-path-filter-cel"
 version = "0.1.0"
 edition = "2024"
 
+description = "Filters the filename lines using CEL."
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-path-filter-cel"
+homepage = "https://github.com/takanoriyanagitani/rs-path-filter-cel"
+documentation = "https://docs.rs/rs-path-filter-cel/latest"
+keywords = ["path", "filter", "cel"]
+category = ["command-line-utilities"]
+
+exclude = [
+ 	"path-filter-cel",
+]
+
 [lints.rust]
 unsafe_code = "forbid"
 
